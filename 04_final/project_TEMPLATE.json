@@ -1,0 +1,16 @@
+{
+  "hook": "КРЮЧОК — ВОПРОС ИЛИ ИНТРИГА",
+  "slogan": "ФИНАЛЬНЫЙ СЛОГАН",
+  "voice": "../03_animation/voice.mp3",
+  "music": "../03_animation/music.m4a",
+  "music_volume": 0.3,
+  "output": "final.mp4",
+  "scenes": [
+    {"clip": "../03_animation/scene01.mp4", "subtitle": "Субтитр первой фразы"},
+    {"clip": "../03_animation/scene02.mp4", "subtitle": "Субтитр второй фразы"},
+    {"clip": "../03_animation/scene03.mp4", "subtitle": "Субтитр третьей фразы"},
+    {"clip": "../03_animation/scene04.mp4", "subtitle": "Субтитр четвёртой фразы"},
+    {"clip": "../03_animation/scene05.mp4", "subtitle": "Субтитр пятой фразы"},
+    {"clip": "../03_animation/scene06.mp4", "subtitle": ""}
+  ]
+}
