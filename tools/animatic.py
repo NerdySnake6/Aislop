@@ -1,0 +1,48 @@
+import subprocess, os
+F='tools/Montserrat-ExtraBold.ttf'
+D='02_images/ryadom/'
+# (file, seconds, subtitle, crop_focus) crop_focus: None or (x_frac,y_frac,zoom)
+S=[
+('01a_hall_wide.jpg',2.0,'',None),
+('01b_empty_chair_closeup.jpg',1.5,'',None),
+('01c_masha_backstage.jpg',1.5,'',None),
+('01d_voice_message.jpg',2.0,'Папа (голосовое): «Маш, прости. Смена»',None),
+('02a_masha_empty_chair.jpg',3.0,'«Это у нас семейное» · Задание «История семьи»',None),
+('02b_masha_films_family.jpg',2.5,'Маша: «Я сниму папину смену»',None),
+('03a_snowplow_road.jpg',3.0,'',None),
+('03b_school_bus.jpg',2.5,'',(0.30,0.62,1.6)),
+('03c_thermos.jpg',4.0,'',None),
+('04a_masha_program.jpg',3.0,'Маша: «Пап, завтра концерт. Придёшь?»',None),
+('04c_program_handover.jpg',3.0,'Павел: «Ты перестала звать…» Маша: «Я перестала ждать ответа»',None),
+('04b_pavel_realizes.jpg',3.5,'',None),
+('05a_pavel_shift_card.jpg',3.0,'',None),
+('05b_keys_handoff.jpg',4.0,'Павел: «Подменишь меня утром? У Маши концерт»',None),
+('06a_pavel_enters.jpg',2.5,'',None),
+('06b_father_in_seat.jpg',2.5,'',None),
+('06c_father_in_chair_closeup.jpg',2.5,'',None),
+('06d_masha_plays_smile.jpg',3.5,'',None),
+('07b_chair_closer.jpg',3.0,'',None),
+('07c_family_final.jpg',4.0,'РЯДОМ\nУ каждой возможности есть своя история',None),
+]
+os.makedirs('/tmp/anim',exist_ok=True); parts=[]
+def esc(t): return t.replace('\\','\\\\').replace(':','\\:').replace("'","\u2019").replace(',','\\,')
+for i,(f,d,sub,c) in enumerate(S):
+    n=int(d*30); o=f'/tmp/anim/{i:02d}.mp4'
+    if c: x,y,z=c; pre=f"crop=iw/{z}:ih/{z}:iw*{x}-iw/{z}/2:ih*{y}-ih/{z}/2,"
+    else: pre=''
+    vf=pre+f"scale=1080:1920,zoompan=z='1+0.0008*on':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={n}:s=1080x1920:fps=30"
+    if sub:
+        import textwrap
+        title=sub.split('\n')
+        lines=[title[0]] if len(title)>1 else []
+        for part in (title[1:] if len(title)>1 else title): lines+=textwrap.wrap(part,26)
+        y0=1440-len(lines)*70
+        for k,l in enumerate(lines):
+            fs=72 if (k==0 and len(title)>1) else 46
+            vf+=f",drawtext=fontfile={F}:text='{esc(l)}':fontsize={fs}:fontcolor=white:borderw=4:bordercolor=black@0.8:x=(910-text_w)/2:y={y0+k*70}"
+    subprocess.run(['ffmpeg','-y','-loglevel','error','-loop','1','-i',D+f,'-vf',vf,'-frames:v',str(n),'-c:v','libx264','-preset','veryfast','-pix_fmt','yuv420p',o],check=True)
+    parts.append(o)
+open('/tmp/anim/l.txt','w').write(''.join(f"file '{p}'\n" for p in parts))
+subprocess.run(['ffmpeg','-y','-loglevel','error','-f','concat','-safe','0','-i','/tmp/anim/l.txt','-f','lavfi','-t',str(sum(s[1] for s in S)),'-i','anullsrc=r=48000:cl=stereo','-c:v','copy','-c:a','aac','-b:a','192k','-shortest','03_animatic/ryadom_animatic_draft.mp4'],check=True)
+t=0
+for f,d,sub,c in S: print(f"{t:5.1f}–{t+d:5.1f}  {f}  {sub}"); t+=d
