@@ -13,7 +13,7 @@ S=[
 ('03b_school_bus.jpg',2.5,'',(0.30,0.62,1.6)),
 ('03c_thermos.jpg',4.0,'',None),
 ('04a_masha_program.jpg',3.0,'Маша: «Пап, завтра концерт. Придёшь?»',None),
-('04c_program_handover.jpg',3.0,'Павел: «Ты перестала звать…» Маша: «Я перестала ждать ответа»',None),
+('04c_program_handover.jpg',3.0,'Павел: «Ты перестала звать…»|Маша: «Я перестала ждать ответа»',None),
 ('04b_pavel_realizes.jpg',3.5,'',None),
 ('05a_pavel_shift_card.jpg',3.0,'',None),
 ('05b_keys_handoff.jpg',4.0,'Павел: «Подменишь меня утром? У Маши концерт»',None),
@@ -35,11 +35,12 @@ for i,(f,d,sub,c) in enumerate(S):
         import textwrap
         title=sub.split('\n')
         lines=[title[0]] if len(title)>1 else []
-        for part in (title[1:] if len(title)>1 else title): lines+=textwrap.wrap(part,26)
-        y0=1440-len(lines)*70
+        for part in (title[1:] if len(title)>1 else title):
+            for seg in part.split('|'): lines+=textwrap.wrap(seg,26)
+        y0=1760-len(lines)*66
         for k,l in enumerate(lines):
             fs=72 if (k==0 and len(title)>1) else 46
-            vf+=f",drawtext=fontfile={F}:text='{esc(l)}':fontsize={fs}:fontcolor=white:borderw=4:bordercolor=black@0.8:x=(910-text_w)/2:y={y0+k*70}"
+            vf+=f",drawtext=fontfile={F}:text='{esc(l)}':fontsize={fs}:fontcolor=white:borderw=2:bordercolor=black@0.7:x=(w-text_w)/2:y={y0+k*66}:box=1:boxcolor=black@0.35:boxborderw=12"
     subprocess.run(['ffmpeg','-y','-loglevel','error','-loop','1','-i',D+f,'-vf',vf,'-frames:v',str(n),'-c:v','libx264','-preset','veryfast','-pix_fmt','yuv420p',o],check=True)
     parts.append(o)
 open('/tmp/anim/l.txt','w').write(''.join(f"file '{p}'\n" for p in parts))
