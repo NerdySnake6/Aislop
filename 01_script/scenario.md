@@ -1,64 +1,59 @@
-# «БЫЛИНЫ НАШИХ ДНЕЙ» — концепция сериала и пилотная серия
+# «СЛУЧАЙНО» — концепция сериала и пилотная серия
 
-**Команда «Батраканы» · Кейс «У каждой возможности есть своя история»**
+**Команда Aislop · Кейс «У каждой возможности есть своя история»**
 
 ## Концепция сериала
 
-**Название:** «Былины наших дней»
-**Общая тема:** богатыри никуда не делись — они просто сменили меч на ноутбук. Каждый, кто решился и использовал свою возможность, совершает подвиг для своей земли.
-**Жанр:** анимационная комедия-былина (3D-мультфильм). Два слоя: для детей — богатыри, Змей и волшебство; для взрослых — ирония былинного языка о современной жизни («сорок вёрст до аптеки», «48 часов сечи на хакатоне»).
-**Формат:** вертикальные серии 40–60 секунд.
+**Название:** «СЛУЧАЙНО»
+**Общая тема:** у каждой возможности есть своя история. Иногда она начинается со случайности — но продолжается только твоим трудом.
+**Жанр:** семейная анимационная комедия (3D-мультфильм). Два слоя юмора: визуальные гэги — для детей, ироничный закадр — для взрослых.
+**Формат:** вертикальные серии по 40–60 секунд для соцсетей.
 
-**Принцип построения серии (у каждой серии одна схема былины):**
-1. **Богатырь и его земля** — современный герой из конкретного места и проблема, которую он хочет решить.
-2. **Чудище** — то, что мешает действовать: страх, сомнения, лень, неверие окружающих. Показано как сказочное существо.
-3. **Весть** — возможность платформы «Россия — страна возможностей» (конкурс, наставник, команда).
-4. **Сеча** — путь: дружина (команда), старец-наставник, испытание экспертами.
-5. **Подвиг** — конкретный поступок, который меняет жизнь не только героя, но и людей вокруг.
-6. **Присказка** — комичная развязка судьбы чудища.
+**Принцип построения серии (у каждой серии одна схема):**
+1. **Случайность** — питомец героя случайно отправляет заявку на проект платформы «Россия — страна возможностей».
+2. **Паника и сомнения** — герой уверен, что «это не для него».
+3. **Путь** — команда, наставник, работа. Дальше всё делает сам герой.
+4. **Результат** — победа меняет жизнь героя *и его близких / его города*.
+5. **Петля** — питомец снова «случайно» нажимает кнопку.
 
-**Рассказчик — сказитель** в былинной манере (гусли + современный бит).
+**Рассказчик — питомец героя.** Он иронично комментирует события: «истории возможностей глазами тех, кто был рядом».
 
-**Ценности через сюжет, без лозунгов:** малая родина, забота о старших, труд и смелость, наставничество, команда, передача опыта младшим, наследие родной культуры.
+**Ценности, которые сериал показывает через поступки (без лозунгов):** семья и связь поколений, малая родина (успех возвращается домой), труд и упорство, наставничество и команда, равные возможности для ребят из любых городов.
 
 **Будущие серии:**
-- «Илья и Диван-Самоцвет» — Илья 33 года сидел на диване в Муроме, пока не пошёл на проект платформы.
-- «Василиса и Кощей Бюрократович» — девушка-юрист побеждает бумажную волокиту в родном районе.
-- «Добрыня и Соловей-Шумовей» — звукорежиссёр из Рязани записывает голоса старожилов и создаёт аудиомузей города.
+- Серия 2 «Попугай» — попугай повторяет «подавай заявку!», и девушка-повар из Казани попадает на конкурс «Мастера гостеприимства».
+- Серия 3 «Пёс» — пёс приносит в зубах распечатанное положение конкурса, и школьница из Мурманска проходит «Большую перемену».
+- Серия 4 «Капибара» — спокойная капибара учит нервного студента не сдаваться на «Лидерах России».
 
 ---
 
-## Пилот. Серия 1: «Алёша и Змей Сомнений» (~45 сек)
-
-**Чего хотел герой:** чтобы бабушкам в его селе не приходилось ездить за лекарствами за 40 км.
-**Что мешало:** Змей Сомнений о трёх головах — «Ты не айтишник», «Не получится», «Завтра начнёшь».
-**Какую возможность дала платформа:** конкурс → команда → наставник → оценка экспертов.
-**Последствия:** в село прилетают лекарства на дроне; Алёша остаётся и учит детей; Змей «перевоспитан».
+## Пилотная серия: «Кот нажал» (~42 сек)
 
 **Герои (единый вид во всех кадрах):**
-- **Алёша Попов** — 20 лет, русые кудри, курносый, веснушки, красная худи с вышитым славянским орнаментом на груди. Носит ноутбук как меч.
-- **Змей Сомнений** — маленький (размером с кота) ворчливый трёхголовый зелёный дракончик, смешной, не страшный.
-- **Бабушка Нюра** — соседка, тёплый пуховый платок, валенки, добрые морщинки.
-- **Наставник** — современный «старец»: седая борода, очки, свитер.
+- **Ваня** — 20 лет, парень из небольшого города, растрёпанные русые волосы, веснушки, зелёное худи.
+- **Кот Пельмень** — пушистый толстый рыжий кот, белая грудка, большие янтарные глаза. Рассказчик.
+- **Бабушка Вани** — седые волосы в пучке, круглые очки, вязаная кофта.
 
-**Стиль (в конце каждого промпта картинки):** `3D animated family movie style, original characters, Russian folk fairytale meets modern day, soft warm cinematic lighting, expressive cartoon faces, rich colors, highly detailed, vertical 9:16`
-**Музыка:** гусли и балалайка + лёгкий современный бит; к финалу — эпичное нарастание.
+**Хук:** холодный старт — кот наступает на клавиатуру, «Заявка отправлена».
+**Финал / слоган:** «Заявку подал я. Всё остальное — он сам.»
+**Стиль (в конце каждого промпта картинки):** `3D animated family movie style, original characters, soft warm cinematic lighting, expressive cartoon faces, rich colors, highly detailed, vertical 9:16 composition`
+**Музыка:** лёгкая комедийная (пиццикато, укулеле) → тёплая и вдохновляющая в финале.
 
-| № | Сек | Что в кадре | Голос (сказитель) | Текст на экране | Промпт картинки (EN) | Движение (EN) |
-|---|-----|-------------|-------------------|-----------------|----------------------|---------------|
-| 1 | 4 | Алёша на холме над заснеженным селом поднимает ноутбук как меч, на плече — трёхголовый дракончик | «Жил-был богатырь Алёша. Меч у него — ноутбук.» | ХУК: **БЫЛИНА НАШИХ ДНЕЙ** | Epic heroic shot: young guy with curly light-brown hair in a red hoodie with Slavic embroidery stands on a snowy hill above a small Russian village, raising an open laptop above his head like a sword, a tiny grumpy three-headed green dragon sits on his shoulder | wind blows, camera slowly rises from low angle, laptop screen glows |
-| 2 | 5 | Бабушка Нюра на пустой остановке в метель | «В родном селе аптеки нет, а автобус — раз в неделю.» | До аптеки — 40 вёрст | Elderly woman in a warm woolen shawl and felt boots waiting alone at an empty snowy village bus stop, a sign-less pole, snowfall, Alyosha watching sadly from behind a wooden fence | snow falls, grandma rubs her hands, guy frowns |
-| 3 | 5 | Три головы Змея наперебой шепчут Алёше | «Хотел Алёша помочь, да одолел его Змей Сомнений о трёх головах.» | «Ты не айтишник» · «Не получится» · «Завтра» | Alyosha sitting at a desk in a wooden village house, the tiny three-headed green dragon on the desk, three heads whispering into his ears from different sides, comic, Alyosha looks tired | three dragon heads talk over each other, guy covers his ears |
-| 4 | 5 | Телефон светится, как волшебный свиток; Змей поперхнулся | «И пришла весть: открыт приём заявок. Нажал Алёша — Змей аж поперхнулся.» | Весть пришла | Alyosha holding a glowing smartphone that shines with magical golden light like a fairytale scroll, the three-headed dragon chokes in shock with all three mouths open | golden light bursts from the phone, dragon coughs, guy smiles |
-| 5 | 5 | Хакатон как былинная сеча: дружина, наставник | «Нашлась ему дружина, а старец-наставник научил главному.» | Дружина и наставник | Bright modern hackathon hall, Alyosha and three young teammates working on laptops and a drone prototype, a friendly mentor with a grey beard and glasses points at a screen, epic warm light | team works energetically, mentor nods, drone propellers spin |
-| 6 | 5 | Победа на сцене, Змей стал совсем маленьким | «Сорок восемь часов сечи — и победа!» | Победа! | Alyosha and his team on a stage holding a trophy, confetti falling, the three-headed dragon has shrunk to the size of a mouse and hides behind his sneaker | confetti, team cheers, tiny dragon peeks out |
-| 7 | 6 | Дрон с лекарствами летит над селом к дому бабушки | «Теперь в село лекарства прилетают сами. По небу. Как в сказке.» | Подвиг | A white delivery drone carrying a small medicine box flying over a snowy Russian village with wooden houses and smoke from chimneys, grandma in her shawl waving happily from her porch | drone flies toward the porch and lands gently, grandma claps |
-| 8 | 5 | Алёша учит сельских детей собирать дроны | «А Алёша остался дома — учит ребят одолевать своих Змеев.» | Новая дружина | Alyosha in a cozy village school classroom teaching excited children to assemble small drones, kids smiling, the tiny dragon watching curiously | kids lift a drone, it hovers, everyone laughs |
-| 9 | 4 | Присказка: Змей в бейдже тестирует дрон | «А Змей? Змей теперь у него тестировщиком.» | БЫЛИНЫ НАШИХ ДНЕЙ · Серия 1 | The tiny three-headed green dragon wearing a small badge, seriously testing a drone remote control, each head looking at a different screen, comic | dragon presses buttons, drone wobbles, three heads look at camera |
+| № | Сек | Что в кадре | Голос (кот Пельмень) | Субтитр / текст на экране | Промпт картинки (EN) | Движение (EN) |
+|---|-----|-------------|----------------------|---------------------------|----------------------|---------------|
+| 1 | 4 | Кот прошёл по ноутбуку, на экране зелёная галочка | «Заявку подал я. Мой человек пока не в курсе.» | ХУК: **ЗАЯВКУ ПОДАЛ КОТ** | A chubby fluffy ginger cat with a white chest and big amber eyes stepping proudly across an open laptop keyboard on a cozy desk at night, laptop screen glowing with a big green checkmark | cat walks across the keyboard and sits, looks smugly at the camera |
+| 2 | 5 | Ваня видит экран, в ужасе, падает со стула | «Это Ваня. Три года он начинал новую жизнь с понедельника.» | Три года «с понедельника» | A 20-year-old guy with messy light-brown hair, freckles and a green hoodie staring at a laptop in shock in a small cozy bedroom, the ginger cat sitting next to the laptop | guy jumps back in panic and tips over on his chair, cat stays calm |
+| 3 | 5 | Ваня с рюкзаком на вокзале, из рюкзака выглядывает кот | «Отменить заявку было нельзя. Пришлось ехать.» | Отменить было нельзя | The same guy in the green hoodie at a small-town train station platform holding a backpack, the ginger cat's head peeking out of the backpack, morning light | guy takes a deep breath and steps forward toward the train, cat looks around curiously |
+| 4 | 5 | Хакатон: команда за ноутбуками, наставник, кот спит на тёплом зарядном | «Наставник, команда, двое суток без сна. Я спал за всех.» | Двое суток без сна | A bright modern hackathon hall, the guy in the green hoodie coding with three young teammates around laptops, a friendly mentor pointing at a screen, the ginger cat sleeping on a warm laptop charger | team works energetically, mentor nods, cat sleeps and twitches its ear |
+| 5 | 5 | Команда на сцене, конфетти | «А потом они победили. Лично я не удивился.» | Победа! | The guy in the green hoodie and his three teammates on a stage holding a big trophy, colorful confetti falling, stage lights, happy faces | confetti falls, team jumps with joy, camera slowly pushes in |
+| 6 | 6 | Ваня дома, показывает бабушке приложение на телефоне | «Ваня вернулся домой и сделал приложение: теперь соседи помогают бабушкам за один клик.» | Приложение для своего города | The guy in the green hoodie sitting at a kitchen table in a cozy small-town apartment, showing a smartphone app to his grandmother with grey hair in a bun, round glasses and a knitted cardigan, she smiles, the ginger cat on the windowsill | grandmother taps the phone and smiles widely, guy smiles proudly |
+| 7 | 5 | Бабушка гордо показывает телефон соседкам на лавочке | «Бабушка теперь главная по технологиям во дворе.» | Главная по технологиям | The grandmother with grey hair in a bun and round glasses proudly showing her smartphone to two elderly neighbor women on a bench in a sunny courtyard of a small Russian town, autumn trees | grandmother proudly explains, neighbors lean in amazed |
+| 8 | 4 | Ваня обнимает кота у окна, закат над городом | «Заявку подал я. Всё остальное — он сам.» | СЛОГАН: **ЗАЯВКУ ПОДАЛ КОТ. ВСЁ ОСТАЛЬНОЕ — САМ** | The guy in the green hoodie hugging the chubby ginger cat by a window, warm sunset over a small town outside, cozy and heartfelt | slow push-in, cat purrs and closes its eyes |
+| 9 | 3 | Петля: кот снова на клавиатуре, галочка | «Ой.» | СЛУЧАЙНО · Серия 1 | The chubby ginger cat stepping on the laptop keyboard again, the screen glowing with a green checkmark, the cat looking at the camera with an innocent face | cat steps on keyboard, freezes, looks at the camera innocently |
 
-**Текст для озвучки (сказитель):**
-Жил-был богатырь Алёша. Меч у него — ноутбук. [pause] В родном селе аптеки нет, а автобус — раз в неделю. [pause] Хотел Алёша помочь, да одолел его Змей Сомнений о трёх головах. [pause] И пришла весть: открыт приём заявок. Нажал Алёша — Змей аж поперхнулся. [pause] Нашлась ему дружина, а старец-наставник научил главному. [pause] Сорок восемь часов сечи — и победа! [pause] Теперь в село лекарства прилетают сами. По небу. Как в сказке. [pause] А Алёша остался дома — учит ребят одолевать своих Змеев. [pause] А Змей? Змей теперь у него тестировщиком.
+**Текст для озвучки целиком** (между фразами `[pause]`):
+[playful] Заявку подал я. Мой человек пока не в курсе. [pause] Это Ваня. Три года он начинал новую жизнь с понедельника. [pause] Отменить заявку было нельзя. Пришлось ехать. [pause] Наставник, команда, двое суток без сна. Я спал за всех. [pause] А потом они победили. Лично я не удивился. [pause] [warm] Ваня вернулся домой и сделал приложение: теперь соседи помогают бабушкам за один клик. [pause] Бабушка теперь главная по технологиям во дворе. [pause] Заявку подал я. Всё остальное — он сам. [pause] [surprised] Ой.
 
 **Финальная плашка:** «У каждой возможности есть своя история» · «Россия — страна возможностей»
 
-**Авторские права:** все персонажи, сюжет, тексты — оригинальные; былинные мотивы — народное творчество (общественное достояние); изображения, видео, голос и музыка сгенерированы нейросетями для этого ролика; без чужих брендов, персонажей и мультфильмов.
+**Авторские права:** все персонажи, сюжет, тексты — оригинальные; изображения, видео, голос и музыка сгенерированы нейросетями для этого ролика; без чужих брендов, персонажей и музыки.
