@@ -7,7 +7,7 @@ S=[
 ('01b_empty_chair_closeup.jpg',1.5,'',None),
 ('01c_masha_backstage.jpg',1.5,'',None),
 ('01d_voice_message.jpg',2.0,'Папа (голосовое): «Маш, прости. Смена»',None),
-('02a_masha_empty_chair.jpg',3.0,'«Это у нас семейное» · Задание «История семьи»',None),
+('02a_masha_empty_chair.jpg',3.0,'«Это у нас семейное» — проект платформы «Россия — страна возможностей»|Задание «История семьи»',None),
 ('02b_masha_films_family.jpg',2.5,'Маша: «Я сниму папину смену»',None),
 ('03a_snowplow_road.jpg',3.0,'',None),
 ('03b_school_bus.jpg',2.5,'',(0.30,0.62,1.6)),
@@ -22,7 +22,7 @@ S=[
 ('06c_father_in_chair_closeup.jpg',2.5,'',None),
 ('06d_masha_plays_smile.jpg',3.5,'',None),
 ('07b_chair_closer.jpg',3.0,'',None),
-('07c_family_final.jpg',4.0,'РЯДОМ\nУ каждой возможности есть своя история',None),
+('07c_family_final.jpg',4.0,'РЯДОМ\nУ каждой возможности есть своя история|«Россия — страна возможностей»',None),
 ]
 os.makedirs('/tmp/anim',exist_ok=True); parts=[]
 def esc(t): return t.replace('\\','\\\\').replace(':','\\:').replace("'","\u2019").replace(',','\\,')
