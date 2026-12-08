@@ -41,4 +41,3 @@
 
 fal.ai (MiniMax H3, Veo 3.1, Kling 3.0, Sonilo), ElevenLabs, Claude, ffmpeg, Adobe Premiere
 
-123
