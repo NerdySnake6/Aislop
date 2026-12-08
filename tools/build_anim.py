@@ -19,9 +19,16 @@ for i,(f,d,sub,c) in enumerate(S):
             fs=72 if (k==0 and len(title)>1) else 46
             vf+=f",drawtext=fontfile={F}:text='{esc(l)}':fontsize={fs}:fontcolor=white:borderw=2:bordercolor=black@0.7:x=(w-text_w)/2:y={y0+k*66}:box=1:boxcolor=black@0.35:boxborderw=12"
     o=f'/tmp/bv/{i:02d}.mp4'
-    subprocess.run(['ffmpeg','-y','-loglevel','error','-i',clip,'-t',str(d),'-vf',vf+f",tpad=stop_mode=clone:stop_duration=2",'-t',str(d),'-an','-c:v','libx264','-preset','veryfast','-crf','18','-pix_fmt','yuv420p',o],check=True)
+    XF=0.4
+    dd=d+(XF if i<len(S)-1 else 0)
+    subprocess.run(['ffmpeg','-y','-loglevel','error','-i',clip,'-t',str(dd),'-vf',vf+f",tpad=stop_mode=clone:stop_duration=3",'-t',str(dd),'-an','-c:v','libx264','-preset','veryfast','-crf','18','-pix_fmt','yuv420p',o],check=True)
     parts.append(o)
-open('/tmp/bv/l.txt','w').write(''.join(f"file '{p}'\n" for p in parts))
-T=sum(s[1] for s in S)
-subprocess.run(['ffmpeg','-y','-loglevel','error','-f','concat','-safe','0','-i','/tmp/bv/l.txt','-f','lavfi','-t',str(T),'-i','anullsrc=r=48000:cl=stereo','-c:v','copy','-c:a','aac','-b:a','192k','-shortest','04_video/ryadom_animation.mp4'],check=True)
+T=sum(s[1] for s in S); XF=0.4
+inp=[];[inp.extend(['-i',p]) for p in parts]
+fc='';prev='[0:v]';off=0.0
+for i in range(1,len(parts)):
+    off+=S[i-1][1]
+    fc+=f"{prev}[{i}:v]xfade=transition=fade:duration={XF}:offset={off:.3f}[x{i}];"; prev=f'[x{i}]'
+fc=fc.rstrip(';')
+subprocess.run(['ffmpeg','-y','-loglevel','error',*inp,'-f','lavfi','-t',str(T),'-i','anullsrc=r=48000:cl=stereo','-filter_complex',fc,'-map',prev,'-map',f'{len(parts)}:a','-c:v','libx264','-preset','veryfast','-crf','18','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-shortest','04_video/ryadom_animation.mp4'],check=True)
 print('ok',T)
