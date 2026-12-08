@@ -3,26 +3,26 @@ F='tools/Montserrat-ExtraBold.ttf'
 D='02_images/ryadom/'
 # (file, seconds, subtitle, crop_focus) crop_focus: None or (x_frac,y_frac,zoom)
 S=[
-('01a_hall_wide.jpg',2.0,'',None),
 ('01b_empty_chair_closeup.jpg',1.5,'',None),
-('01c_masha_backstage.jpg',1.5,'',None),
 ('01d_voice_message.jpg',2.0,'Папа (голосовое): «Маш, прости. Смена»',None),
-('02a_masha_empty_chair.jpg',3.0,'Конкурс «Это у нас семейное»|Президентская платформа «Россия — страна возможностей»|Задание «История семьи»',None),
-('02b_masha_films_family.jpg',2.5,'Маша: «Я сниму папину смену»',None),
-('03a_snowplow_road.jpg',3.0,'',None),
-('03b_school_bus.jpg',2.5,'',(0.30,0.62,1.6)),
-('03c_thermos.jpg',4.0,'',None),
+('01a_hall_wide.jpg',2.0,'',None),
+('01c_masha_backstage.jpg',1.5,'',None),
+('02a_masha_empty_chair.jpg',4.5,'Президентская платформа «Россия — страна возможностей»|Конкурс «Это у нас семейное»|Задание: снять историю своей семьи',None),
+('02b_masha_films_family.jpg',3.5,'Маша: «Сниму для конкурса папину смену»',None),
+('03a_snowplow_road.jpg',3.0,'Ролик для конкурса «Это у нас семейное»: папа расчищает дорогу к школе',None),
+('03b_school_bus.jpg',2.5,'',None),
+('03c_thermos.jpg',2.5,'',None),
 ('04a_masha_program.jpg',3.0,'Маша: «Пап, завтра концерт. Придёшь?»',None),
-('04c_program_handover.jpg',3.0,'Павел: «Ты перестала звать…»|Маша: «Я перестала ждать ответа»',None),
-('04b_pavel_realizes.jpg',3.5,'',None),
-('05a_pavel_shift_card.jpg',3.0,'',None),
+('04c_program_handover.jpg',4.0,[('Павел: «Ты перестала звать…»',0,1.7),('Маша: «Я перестала ждать ответа»',1.8,3.6)],None),
+('04b_pavel_realizes.jpg',3.0,'Конкурсный ролик дочери: папа впервые видит себя её глазами',None),
+('05a_pavel_shift_card.jpg',2.5,'Павел снимает свою смену с графика',None),
 ('05b_keys_handoff.jpg',4.0,'Павел: «Подменишь меня утром? У Маши концерт»',None),
-('06a_pavel_enters.jpg',2.5,'',None),
-('06b_father_in_seat.jpg',2.5,'',None),
+('06a_pavel_enters.jpg',2.5,'На следующий день',None),
 ('06c_father_in_chair_closeup.jpg',2.5,'',None),
 ('06d_masha_plays_smile.jpg',3.5,'',None),
-('07b_chair_closer.jpg',3.0,'',None),
-('07c_family_final.jpg',4.0,'РЯДОМ\nУ каждой возможности есть своя история|Президентская платформа «Россия — страна возможностей»',None),
+('06b_father_in_seat.jpg',2.5,'',None),
+('07a_masha_video.jpg',3.5,'Ролик Маши для конкурса «Это у нас семейное»:|«Мой папа — рядом»',None),
+('07c_family_final.jpg',4.5,'РЯДОМ\nУ каждой возможности есть своя история|Президентская платформа «Россия — страна возможностей»',None),
 ]
 os.makedirs('/tmp/anim',exist_ok=True); parts=[]
 def esc(t): return t.replace('\\','\\\\').replace(':','\\:').replace("'","\u2019").replace(',','\\,')
@@ -37,10 +37,12 @@ for i,(f,d,sub,c) in enumerate(S):
         lines=[title[0]] if len(title)>1 else []
         for part in (title[1:] if len(title)>1 else title):
             for seg in part.split('|'): lines+=textwrap.wrap(seg,26)
-        y0=1760-len(lines)*66
+        sizes=[72 if (k==0 and len(title)>1) else 46 for k in range(len(lines))]
+        steps=[fs+34 for fs in sizes]
+        y0=1790-sum(steps); ys=[y0+sum(steps[:k]) for k in range(len(lines))]
         for k,l in enumerate(lines):
             fs=72 if (k==0 and len(title)>1) else 46
-            vf+=f",drawtext=fontfile={F}:text='{esc(l)}':fontsize={fs}:fontcolor=white:borderw=2:bordercolor=black@0.7:x=(w-text_w)/2:y={y0+k*66}:box=1:boxcolor=black@0.35:boxborderw=12"
+            vf+=f",drawtext=fontfile={F}:text='{esc(l)}':fontsize={fs}:fontcolor=white:borderw=2:bordercolor=black@0.7:x=(w-text_w)/2:y={ys[k]}:box=1:boxcolor=black@0.35:boxborderw=12"
     subprocess.run(['ffmpeg','-y','-loglevel','error','-loop','1','-i',D+f,'-vf',vf,'-frames:v',str(n),'-c:v','libx264','-preset','veryfast','-pix_fmt','yuv420p',o],check=True)
     parts.append(o)
 open('/tmp/anim/l.txt','w').write(''.join(f"file '{p}'\n" for p in parts))
